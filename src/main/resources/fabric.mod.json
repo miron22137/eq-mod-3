@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "eqmod",
+  "version": "1.3.0",
+  "name": "Podgląd EQ",
+  "environment": "*",
+  "entrypoints": { "main": ["eqmod.EqMod"], "client": ["eqmod.EqClient"] },
+  "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16.0", "fabric-api": "*", "java": ">=21" }
+}
